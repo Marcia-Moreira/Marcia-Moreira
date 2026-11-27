@@ -100,6 +100,8 @@
     <img align="center" alt="MM-SQLServer" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg">
      &nbsp;&nbsp;&nbsp;
     <img align="center" alt="MM-SQLite" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg">
+    &nbsp;&nbsp;&nbsp;
+    <img align="center" alt="MM-MongoDB" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg">
 </div>
 
 ##
@@ -130,6 +132,30 @@
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)&nbsp;
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)&nbsp;
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
+<br>
+</div>
+
+<!-- ==================================================================================================================== -->
+<!-- Nuvem / Cloud: -->
+<!-- ==================================================================================================================== -->
+
+<div style="display: inline_block;" align="center">
+    <h3> - Cloud Computing — AWS </h3>
+    &nbsp;
+    <img align="center" alt="MM-AWS" height="50" width="50"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
+</div>
+
+<div align="center">
+
+![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
+![API Gateway](https://img.shields.io/badge/API_Gateway-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
+![EventBridge](https://img.shields.io/badge/EventBridge-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
+![Amazon SNS](https://img.shields.io/badge/Amazon_SNS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
+![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
+![AWS Budgets](https://img.shields.io/badge/AWS_Budgets-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
+
 <br>
 </div>
 
