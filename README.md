@@ -263,6 +263,13 @@
       <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_018-Cafeteria_Carioca_na_AWS_Cloud">GitHub</a></td>
       <td><a href="">Online</a></td>
     </tr>
+    <tr>
+      <td><strong>SpeakEasy Fluent</strong></td>
+      <td>HTML5, CSS3, JavaScript</td>
+      <td>Projeto de aplicação Web para treino de Idiomas.</td>
+      <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_020-SpeakEasy_Fluent">GitHub</a></td>
+      <td><a href="https://marcia-moreira.github.io/Portfolio_Proj_020-SpeakEasy_Fluent/">Online</a></td>
+    </tr>
   </tbody>
 </table>
 
