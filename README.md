@@ -181,7 +181,7 @@
 
 ##
 <!-- ==================================================================================================================== -->
-<!-- Cyber Security — Segurança da Informação -->
+<!-- Data Analytics -->
 <!-- ==================================================================================================================== -->
 <div align="center">
 <h3> - Data Analytics - </h3>
@@ -251,6 +251,53 @@
       <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_005-AppMobileLike">GitHub</a></td>
       <td><a href="https://marcia-moreira.github.io/Portfolio_Proj_005-AppMobileLike/">Online</a></td>
     </tr>
+    <tr>
+  <td><strong>Angular & Integração</strong></td>
+  <td>Angular, TypeScript, Componentes, Integração</td>
+  <td>Projeto desenvolvido em bootcamp, explorando a construção de componentes e a integração entre aplicações no contexto de desenvolvimento Web.</td>
+  <td><a href="https://github.com/Marcia-Moreira/Bootcamp-WMC-BackEnd_DotNet-Angular">GitHub</a></td>
+  <td>—</td>
+</tr>
+
+<tr>
+  <td><strong>Game Genius 1980</strong></td>
+  <td>HTML5, CSS3, JavaScript, DOM, Áudio</td>
+  <td>Recriação interativa do jogo Genius, com manipulação do DOM, controle de áudio, temporizadores e lógica para sequências de cores e comandos.</td>
+  <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_001-Game_Genius_1980">GitHub</a></td>
+  <td>—</td>
+</tr>
+
+<tr>
+  <td><strong>Teclado Virtual Interativo</strong></td>
+  <td>HTML5, CSS3, JavaScript, Eventos, Áudio</td>
+  <td>Aplicação interativa de teclado musical, com captura de eventos de teclado e reprodução de sons por meio de recursos JavaScript.</td>
+  <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_002-Teclado-Piano-RED">GitHub</a></td>
+  <td>—</td>
+</tr>
+
+<tr>
+  <td><strong>API RESTful — Squad</strong></td>
+  <td>C#, .NET, API REST, Git, GitHub</td>
+  <td>Desenvolvimento colaborativo de API RESTful, trabalhando com rotas, consumo de dados, organização do código e versionamento em equipe.</td>
+  <td><a href="https://github.com/Marcia-Moreira/desafio-api-com-dot-net">GitHub</a></td>
+  <td>—</td>
+</tr>
+
+<tr>
+  <td><strong>Sistema de Gestão — POO</strong></td>
+  <td>C#, POO, Classes, Encapsulamento</td>
+  <td>Exercício de modelagem orientada a objetos, aplicando classes, encapsulamento e organização de regras de negócio em um sistema de gestão acadêmica.</td>
+  <td><a href="https://github.com/Marcia-Moreira/desafio-poo-gestao-faculdade">GitHub</a></td>
+  <td>—</td>
+</tr>
+
+<tr>
+  <td><strong>Cafeteria Carioca na AWS</strong></td>
+  <td>HTML5, CSS3, JavaScript, AWS Cloud</td>
+  <td>Projeto de aplicação Web estática com hospedagem na nuvem AWS, colocando em prática conceitos de infraestrutura e publicação de aplicações.</td>
+  <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_018-Cafeteria_Carioca_na_AWS_Cloud">GitHub</a></td>
+  <td>—</td>
+</tr>
   </tbody>
 </table>
 
