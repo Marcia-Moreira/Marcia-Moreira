@@ -216,10 +216,24 @@
   <tbody align="center">
     <tr>
       <td><strong>Cafeteria Carioca</strong></td>
-      <td>HTML5-CSS3-JS</td>
-      <td>Implementação de interface de login com foco em usabilidade e adaptação responsiva para diferentes dispositivos</td>
-      <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_001-LoginResponsivo">GitHub</a></td>
-      <td><a href="https://marcia-moreira.github.io/Portfolio_Proj_001-LoginResponsivo/">Online</a></td>
+      <td>HTML5, CSS3, JavaScript, Bootstrap</td>
+      <td>Landing page responsiva para uma cafeteria com foco em experiência do usuário. Inclui apresentação de produtos, simulação de carrinho com animação de itens e atualização dinâmica do contador, alternância entre temas claro e escuro, menu hambúrguer e mapa interativo de localização.</td>
+      <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_010-Site_Cafeteria_Carioca">GitHub</a></td>
+      <td><a href="https://marcia-moreira.github.io/Portfolio_Proj_010-Site_Cafeteria_Carioca/">Online</a></td>
+    </tr>
+    <tr>
+      <td><strong>Cafeteria Carioca na navem AWS</strong></td>
+      <td>HTML5, CSS3, JavaScript, AWS Cloud</td>
+      <td>Projeto de aplicação Web estática com hospedagem na nuvem AWS, colocando em prática conceitos de infraestrutura e publicação de aplicações.</td>
+      <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_018-Cafeteria_Carioca_na_AWS_Cloud">GitHub</a></td>
+      <td><a href="">—</a></td>
+    </tr>
+    <tr>
+      <td><strong>LyricFlow English</strong></td>
+      <td>HTML5, CSS3, JavaScript, JSON, Áudio</td>
+      <td>Aplicação interativa para prática de inglês com músicas, reprodução de áudio e sincronização de letras em inglês, português e fonética. Utiliza JavaScript para controlar a exibição das frases conforme a reprodução e JSON para estruturar letras e marcações de tempo.</td>
+      <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_009-LyricFlow_English">GitHub</a></td>
+      <td><a href="https://marcia-moreira.github.io/Portfolio_Proj_009-LyricFlow_English/">Online</a></td>
     </tr>
     <tr>
       <td><strong>Angular & Integração</strong></td>
@@ -257,23 +271,16 @@
       <td><a href="">—</a></td>
     </tr>
     <tr>
-      <td><strong>Cafeteria Carioca na AWS</strong></td>
-      <td>HTML5, CSS3, JavaScript, AWS Cloud</td>
-      <td>Projeto de aplicação Web estática com hospedagem na nuvem AWS, colocando em prática conceitos de infraestrutura e publicação de aplicações.</td>
-      <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_018-Cafeteria_Carioca_na_AWS_Cloud">GitHub</a></td>
-      <td><a href="">—</a></td>
-    </tr>
-    <tr>
-      <td><strong>SpeakEasy Fluent</strong></td>
-      <td>HTML5, CSS3, JavaScript</td>
-      <td>Projeto de aplicação Web para treino de Idiomas.</td>
+      <td><strong>SpeakEasy Fluent — MVP Piloto</strong></td>
+      <td>HTML5, CSS3, JavaScript, JSON</td>
+      <td>Aplicação Web para prática de idiomas, com frases organizadas em arquivos JSON e recursos interativos para leitura e treino. MVP desenvolvido como versão inicial do projeto, cuja evolução prevê persistência em banco de dados e funcionalidades CRUD em repositório Privado.</td>
       <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_020-SpeakEasy_Fluent">GitHub</a></td>
       <td><a href="https://marcia-moreira.github.io/Portfolio_Proj_020-SpeakEasy_Fluent/">Online</a></td>
     </tr>
     <tr>
       <td><strong>Sistema de Abrigo e Adoção de Animais</strong></td>
       <td>Python, Django, SQLite, HTML5, CSS3, Bootstrap</td>
-      <td>Aplicação Web Full Stack desenvolvida em equipe, com cadastro e gerenciamento de animais, pesquisa por nome ou espécie, páginas de detalhes, fluxo de adoção e painel administrativo. Projeto colaborativo com organização de tarefas via Kanban.</td>
+      <td>Aplicação Web Full Stack desenvolvida em equipe, com cadastro e gerenciamento de animais, pesquisa por nome ou espécie, páginas de detalhes, fluxo de adoção e painel administrativo. Projeto colaborativo com organização de tarefas via Kanban. <em>(Deploy original de demonstração atualmente indisponível.)</em></td>
       <td><a href="https://github.com/Marcia-Moreira/ProjetoFinal_SquadAmeenahGuribFakim">GitHub</a></td>
       <td><a href="https://marcia-moreira.github.io/ProjetoFinal_SquadAmeenahGuribFakim/">Online</a></td>
     </tr>
