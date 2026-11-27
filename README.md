@@ -283,10 +283,8 @@
       <td>Aplicação Web para prática de idiomas, com foco em
       experiência de aprendizagem, autenticação e gerenciamento
       de conteúdo. Em desenvolvimento.</td>
-      <td>
-        <a href="LINK_DO_DEPLOY">Demonstração privada</a> |
-        <a href="LINK_DO_REPOSITORIO_PRIVADO">Repositório privado</a>
-      </td>
+      <td><a href="LINK_DO_DEPLOY">Demonstração privada</a></td>
+      <td><a href="LINK_DO_REPOSITORIO_PRIVADO">Repositório privado</a></td>
     </tr>
     <tr>
       <td><strong>Sistema de Abrigo e Adoção de Animais</strong></td>
