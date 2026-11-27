@@ -18,7 +18,7 @@
 <!-- SOBRE: -->
 <!-- ==================================================================================================================== -->
 <div style="display: inline_block" align="center">
-    <h2> 👩🏽‍💻 Desenvolvedora em transição com foco em soluções e processos </h2>
+    <h2> 👩🏽‍💻 Desenvolvedora com foco em soluções e processos </h2>
     <!-- <p> Aprofundando meus 🌱 conhecimentos em  <strong> JavaScript <strong> e cursando PÓS Graduação em <strong> Desenvolvimento Web Full Stack <strong></p> -->
     <p>
     Construo projetos práticos em JavaScript, Python e fundamentos de Cloud (AWS), com foco em resolver problemas reais, organizar fluxos e melhorar a experiência do usuário.
@@ -34,7 +34,7 @@
 <!-- CÓDIGO DA COBRINHA - SNAKE (26-01-2024) -->
 <!-- ==================================================================================================================== -->
 <div style="display: inline_block" align="center">
-    <h2> 🐍 Snake Commits 🐍 </h2>
+    <h2> - 🐍 Snake Commits 🐍 - </h2>
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marcia-moreira/marcia-moreira/output/github-contribution-grid-snake-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marcia-moreira/marcia-moreira/output/github-contribution-grid-snake.svg">
@@ -47,21 +47,22 @@
 <!-- ==================================================================================================================== -->
 <div style="display: inline_block" align="center">
     <!-- <h2> - TECNOLOGIAS / SKILLs / STACKs - </h2> -->
-    <h2> 🌐  Tecnologias | Skills | Stacks  🌐 </h2>
-    &nbsp;    
+    <h2> 🌐  Tecnologias | Skills | Stacks  🌐 </h2>    
 </div>
 
 <!-- ==================================================================================================================== -->
 <!--  CERTIFICAÇÕES: -->
 <!-- ==================================================================================================================== -->
 <div style="display: inline_block;" align="center">
-  <h3>Certificação AWS Cloud Practitioner</h3>
+  <h3> - Certificação AWS Cloud Practitioner - </h3>
 
   <a href="https://www.credly.com/badges/0bf604db-c0ef-4c4a-9550-b6224e658845/public_url">
     <img src="./assets/aws-cloud-practitioner-032026-p.png" width=80px">
     <p>-Clique na Badge para Veriricar a Certificação na Credly-</p>
   </a>
 </div>
+
+##
 <!-- ==================================================================================================================== -->
 <!--  LINGUAGENS: -->
 <!-- ==================================================================================================================== -->
@@ -84,6 +85,8 @@
     &nbsp;&nbsp;&nbsp;
     <img align="center" alt="MM-Markdown-Light" height="50" width="50" src="https://raw.githubusercontent.com/github/explore/main/topics/markdown/markdown.png">
     &nbsp;&nbsp;&nbsp;
+    <img align="center" alt="MM-TypeScript" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg">
+    &nbsp;&nbsp;&nbsp;
 </div>
 
 ##
@@ -102,6 +105,10 @@
     <img align="center" alt="MM-SQLite" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg">
     &nbsp;&nbsp;&nbsp;
     <img align="center" alt="MM-MongoDB" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg">
+    &nbsp;&nbsp;&nbsp;
+    <img align="center" alt="MM-Supabase" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg">
+    &nbsp;&nbsp;&nbsp;
+    <!-- <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"> -->
 </div>
 
 ##
@@ -114,7 +121,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)&nbsp;
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)&nbsp;
 ![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white)&nbsp;
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github-pages&logoColor=white)](https://marcia-moreira.github.io/Challange_01-WoMakersCode-Intro_Star_Wars_MM/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=github-pages&logoColor=white)](https://marcia-moreira.github.io/Challange_01-WoMakersCode-Intro_Star_Wars_MM/)&nbsp;
 </div>
 
 ##
@@ -123,15 +130,19 @@
 <!-- ==================================================================================================================== -->
 <div align="center">
 <h3> - FrameWorks | IDE's | Ferramentas Diversas - </h3>
-    
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)&nbsp;    
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)&nbsp;
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)&nbsp;
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)&nbsp;
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)&nbsp;
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)&nbsp;
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)&nbsp;
 ![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)&nbsp;
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)&nbsp;
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)&nbsp;
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&nbsp;
+
 <br>
 </div>
 
@@ -139,9 +150,8 @@
 <!-- ==================================================================================================================== -->
 <!-- Nuvem / Cloud: -->
 <!-- ==================================================================================================================== -->
-
 <div style="display: inline_block;" align="center">
-    <h3> - Cloud Computing — Serviços AWS </h3>
+    <h3> - Cloud Computing — Serviços AWS - </h3>
 </div>
 <div align="center">
 
@@ -153,6 +163,34 @@
 ![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
 ![AWS Budgets](https://img.shields.io/badge/AWS_Budgets-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
 <br>
+</div>
+
+##
+<!-- ==================================================================================================================== -->
+<!-- Cyber Security — Segurança da Informação -->
+<!-- ==================================================================================================================== -->
+<div align="center">
+<h3> - Cyber Security — Segurança da Informação - </h3>
+
+<img src="https://img.shields.io/badge/Cyber_Security-2E3440?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Cyber Security">
+&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Information_Security-00599C?style=for-the-badge&logo=shield&logoColor=white" alt="Information Security">
+&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP">
+</div>
+
+##
+<!-- ==================================================================================================================== -->
+<!-- Cyber Security — Segurança da Informação -->
+<!-- ==================================================================================================================== -->
+<div align="center">
+<h3> - Data Analytics - </h3>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+&nbsp;&nbsp;&nbsp;
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
 </div>
 
 ##
