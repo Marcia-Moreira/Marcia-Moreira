@@ -226,7 +226,7 @@
       <td>Angular, TypeScript, Componentes, Integração</td>
       <td>Projeto desenvolvido em bootcamp, explorando a construção de componentes e a integração entre aplicações no contexto de desenvolvimento Web.</td>
       <td><a href="https://github.com/Marcia-Moreira/Bootcamp-WMC-BackEnd_DotNet-Angular">GitHub</a></td>
-      <td><a href="">Online</a></td>
+      <td><a href="">—</a></td>
     </tr>
     <tr>
       <td><strong>Game Genius 1980</strong></td>
@@ -247,21 +247,21 @@
       <td>C#, .NET, API REST, Git, GitHub</td>
       <td>Desenvolvimento colaborativo de API RESTful, trabalhando com rotas, consumo de dados, organização do código e versionamento em equipe.</td>
       <td><a href="https://github.com/Marcia-Moreira/desafio-api-com-dot-net">GitHub</a></td>
-      <td><a href="">Online</a></td>
+      <td><a href="">—</a></td>
     </tr>
     <tr>
       <td><strong>Sistema de Gestão — POO</strong></td>
       <td>C#, POO, Classes, Encapsulamento</td>
       <td>Exercício de modelagem orientada a objetos, aplicando classes, encapsulamento e organização de regras de negócio em um sistema de gestão acadêmica.</td>
       <td><a href="https://github.com/Marcia-Moreira/desafio-poo-gestao-faculdade">GitHub</a></td>
-      <td><a href="">Online</a></td>
+      <td><a href="">—</a></td>
     </tr>
     <tr>
       <td><strong>Cafeteria Carioca na AWS</strong></td>
       <td>HTML5, CSS3, JavaScript, AWS Cloud</td>
       <td>Projeto de aplicação Web estática com hospedagem na nuvem AWS, colocando em prática conceitos de infraestrutura e publicação de aplicações.</td>
       <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_018-Cafeteria_Carioca_na_AWS_Cloud">GitHub</a></td>
-      <td><a href="">Online</a></td>
+      <td><a href="">—</a></td>
     </tr>
     <tr>
       <td><strong>SpeakEasy Fluent</strong></td>
@@ -269,6 +269,13 @@
       <td>Projeto de aplicação Web para treino de Idiomas.</td>
       <td><a href="https://github.com/Marcia-Moreira/Portfolio_Proj_020-SpeakEasy_Fluent">GitHub</a></td>
       <td><a href="https://marcia-moreira.github.io/Portfolio_Proj_020-SpeakEasy_Fluent/">Online</a></td>
+    </tr>
+    <tr>
+      <td><strong>Sistema de Abrigo e Adoção de Animais</strong></td>
+      <td>Python, Django, SQLite, HTML5, CSS3, Bootstrap</td>
+      <td>Aplicação Web Full Stack desenvolvida em equipe, com cadastro e gerenciamento de animais, pesquisa por nome ou espécie, páginas de detalhes, fluxo de adoção e painel administrativo. Projeto colaborativo com organização de tarefas via Kanban.</td>
+      <td><a href="https://github.com/Marcia-Moreira/ProjetoFinal_SquadAmeenahGuribFakim">GitHub</a></td>
+      <td><a href="https://marcia-moreira.github.io/ProjetoFinal_SquadAmeenahGuribFakim/">Online</a></td>
     </tr>
   </tbody>
 </table>
