@@ -135,17 +135,14 @@
 <br>
 </div>
 
+##
 <!-- ==================================================================================================================== -->
 <!-- Nuvem / Cloud: -->
 <!-- ==================================================================================================================== -->
 
 <div style="display: inline_block;" align="center">
-    <h3> - Cloud Computing — AWS </h3>
-    &nbsp;
-    <img align="center" alt="MM-AWS" height="50" width="50"
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
+    <h3> - Cloud Computing — Serviços AWS </h3>
 </div>
-
 <div align="center">
 
 ![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
@@ -155,27 +152,10 @@
 ![Amazon SNS](https://img.shields.io/badge/Amazon_SNS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
 ![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
 ![AWS Budgets](https://img.shields.io/badge/AWS_Budgets-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)&nbsp;
-
 <br>
 </div>
 
-<!-- ==================================================================================================================== -->
-
-<div align="center">
-
-<h3>- Serviços AWS -</h3>
-
-![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)&nbsp;
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)&nbsp;
-![EventBridge](https://img.shields.io/badge/EventBridge-FF9900?style=for-the-badge&logo=amazoneventbridge&logoColor=white)&nbsp;
-
-![API Gateway](https://img.shields.io/badge/API_Gateway-FF9900?style=for-the-badge)&nbsp;
-![Amazon SNS](https://img.shields.io/badge/Amazon_SNS-FF9900?style=for-the-badge)&nbsp;
-![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF9900?style=for-the-badge)&nbsp;
-![AWS Budgets](https://img.shields.io/badge/AWS_Budgets-FF9900?style=for-the-badge)
-
-</div>
-
+##
 <!-- ==================================================================================================================== -->
 <!-- PROJETOS E SEUS LINKS  -->
 <!-- ==================================================================================================================== -->
